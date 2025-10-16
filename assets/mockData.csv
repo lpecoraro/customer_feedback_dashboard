@@ -1,0 +1,121 @@
+id,date,region,product_category,rating,nps_score,sentiment,comment,wait_time_min,loyalty_member
+1,2025-10-01,North,espresso,4,8,positive,"Great espresso, perfect crema",5,true
+2,2025-10-01,South,cappuccino,5,10,positive,"Best cappuccino in town!",3,true
+3,2025-10-02,East,latte,3,6,neutral,"Latte was lukewarm",8,false
+4,2025-10-02,West,americano,2,4,negative,"Too bitter, needs more water",10,false
+5,2025-10-03,North,pastry,5,9,positive,"Delicious croissant, flaky and buttery",2,true
+6,2025-10-03,South,espresso,4,8,positive,"Consistently good espresso",4,false
+7,2025-10-04,East,cappuccino,1,2,negative,"Burnt milk taste, unacceptable",12,false
+8,2025-10-04,West,latte,3,7,neutral,"Good but not exceptional",7,true
+9,2025-10-05,North,americano,4,8,positive,"Strong and flavorful",5,true
+10,2025-10-05,South,pastry,2,5,neutral,"Scone was dry",3,false
+11,2025-10-06,East,espresso,5,10,positive,"Perfect shot every time",4,true
+12,2025-10-06,West,cappuccino,3,6,neutral,"Foam could be better",6,false
+13,2025-10-07,North,latte,4,8,positive,"Creamy and well-balanced",5,true
+14,2025-10-07,South,americano,2,4,negative,"Watery and weak",9,false
+15,2025-10-08,East,pastry,5,9,positive,"Amazing almond croissant!",2,true
+16,2025-10-08,West,espresso,3,7,neutral,"Decent but not outstanding",5,false
+17,2025-10-09,North,cappuccino,4,8,positive,"Beautiful latte art",4,true
+18,2025-10-09,South,latte,1,3,negative,"Milk was scalded",11,false
+19,2025-10-10,East,americano,5,9,positive,"Strong and smooth",6,true
+20,2025-10-10,West,pastry,4,7,positive,"Fresh and tasty muffin",3,false
+21,2025-10-11,North,espresso,3,6,neutral,"Okay but could be hotter",7,true
+22,2025-10-11,South,cappuccino,5,10,positive,"Perfect balance of coffee and milk",4,false
+23,2025-10-12,East,latte,2,5,neutral,"Too much foam",8,true
+24,2025-10-12,West,americano,4,8,positive,"Just the right strength",5,false
+25,2025-10-13,North,pastry,1,2,negative,"Stale danish",4,true
+26,2025-10-13,South,espresso,5,9,positive,"Excellent single origin",3,false
+27,2025-10-14,East,cappuccino,3,7,neutral,"Average at best",6,true
+28,2025-10-14,West,latte,4,8,positive,"Consistently good",5,false
+29,2025-10-15,North,americano,2,4,negative,"Burnt aftertaste",9,true
+30,2025-10-15,South,pastry,5,10,positive,"Best cinnamon roll ever!",2,false
+31,2025-10-16,East,espresso,4,8,positive,"Great crema and body",4,true
+32,2025-10-16,West,cappuccino,3,6,neutral,"Milk texture could improve",7,false
+33,2025-10-17,North,latte,5,9,positive,"Perfectly steamed milk",5,true
+34,2025-10-17,South,americano,1,3,negative,"Too bitter, undrinkable",10,false
+35,2025-10-18,East,pastry,4,7,positive,"Fresh and flaky croissant",3,true
+36,2025-10-18,West,espresso,3,7,neutral,"Decent but not remarkable",6,false
+37,2025-10-19,North,cappuccino,5,10,positive,"Barista knows their craft!",4,true
+38,2025-10-19,South,latte,2,5,neutral,"Could be hotter",8,false
+39,2025-10-20,East,americano,4,8,positive,"Strong and satisfying",5,true
+40,2025-10-20,West,pastry,3,6,neutral,"Good but overpriced",4,false
+41,2025-10-21,North,espresso,5,9,positive,"Perfect morning pick-me-up",3,true
+42,2025-10-21,South,cappuccino,4,8,positive,"Creamy and delicious",5,false
+43,2025-10-22,East,latte,1,2,negative,"Milk was curdled",12,true
+44,2025-10-22,West,americano,3,7,neutral,"Average americano",6,false
+45,2025-10-23,North,pastry,5,10,positive,"Worth every calorie!",2,true
+46,2025-10-23,South,espresso,4,8,positive,"Smooth with chocolate notes",4,false
+47,2025-10-24,East,cappuccino,2,5,neutral,"Too much cinnamon on top",7,true
+48,2025-10-24,West,latte,3,6,neutral,"Could be more flavorful",6,false
+49,2025-10-25,North,americano,5,9,positive,"Bold and balanced",5,true
+50,2025-10-25,South,pastry,4,7,positive,"Blueberry muffin was moist",3,false
+51,2025-10-26,East,espresso,3,7,neutral,"Acceptable but not great",5,true
+52,2025-10-26,West,cappuccino,1,3,negative,"Bitter and over-extracted",9,false
+53,2025-10-27,North,latte,4,8,positive,"Nice presentation",5,true
+54,2025-10-27,South,americano,2,4,negative,"Watery and weak",8,false
+55,2025-10-28,East,pastry,5,10,positive,"Perfect chocolate croissant",2,true
+56,2025-10-28,West,espresso,3,6,neutral,"Decent but forgettable",6,false
+57,2025-10-29,North,cappuccino,4,8,positive,"Good foam consistency",4,true
+58,2025-10-29,South,latte,5,9,positive,"Best latte I've had",5,false
+59,2025-10-30,East,americano,3,7,neutral,"Standard americano",7,true
+60,2025-10-30,West,pastry,2,5,neutral,"Scone was too crumbly",4,false
+61,2025-10-31,North,espresso,5,10,positive,"Perfectly extracted",3,true
+62,2025-10-31,South,cappuccino,4,8,positive,"Great with extra cinnamon",5,false
+63,2025-11-01,East,latte,1,2,negative,"Milk was burnt",11,true
+64,2025-11-01,West,americano,3,7,neutral,"Average black coffee",6,false
+65,2025-11-02,North,pastry,5,9,positive,"Almond croissant to die for!",2,true
+66,2025-11-02,South,espresso,4,8,positive,"Consistent quality",4,false
+67,2025-11-03,East,cappuccino,3,6,neutral,"Could be hotter",7,true
+68,2025-11-03,West,latte,2,5,neutral,"Too milky for my taste",6,false
+69,2025-11-04,North,americano,5,10,positive,"Strong and aromatic",5,true
+70,2025-11-04,South,pastry,4,7,positive,"Fresh banana bread",3,false
+71,2025-11-05,East,espresso,3,7,neutral,"Good but not amazing",5,true
+72,2025-11-05,West,cappuccino,1,3,negative,"Undrinkable, sent it back",9,false
+73,2025-11-06,North,latte,4,8,positive,"Nice latte art",5,true
+74,2025-11-06,South,americano,2,4,negative,"Tasted stale",8,false
+75,2025-11-07,East,pastry,5,10,positive,"Perfect pain au chocolat",2,true
+76,2025-11-07,West,espresso,3,6,neutral,"Average espresso",6,false
+77,2025-11-08,North,cappuccino,4,8,positive,"Well-balanced flavors",4,true
+78,2025-11-08,South,latte,5,9,positive,"Creamy and delicious",5,false
+79,2025-11-09,East,americano,3,7,neutral,"Standard black coffee",7,true
+80,2025-11-09,West,pastry,2,5,neutral,"Muffin was dry",4,false
+81,2025-11-10,North,espresso,5,10,positive,"Perfect every time",3,true
+82,2025-11-10,South,cappuccino,4,8,positive,"Great with extra chocolate",5,false
+83,2025-11-11,East,latte,1,2,negative,"Milk was sour",11,true
+84,2025-11-11,West,americano,3,7,neutral,"Decent but not special",6,false
+85,2025-11-12,North,pastry,5,9,positive,"Best croissants in the city",2,true
+86,2025-11-12,South,espresso,4,8,positive,"Smooth and rich",4,false
+87,2025-11-13,East,cappuccino,3,6,neutral,"Could be better",7,true
+88,2025-11-13,West,latte,2,5,neutral,"Too much foam",6,false
+89,2025-11-14,North,americano,5,10,positive,"Strong and satisfying",5,true
+90,2025-11-14,South,pastry,4,7,positive,"Delicious apple turnover",3,false
+91,2025-11-15,East,espresso,3,7,neutral,"Okay but not great",5,true
+92,2025-11-15,West,cappuccino,1,3,negative,"Awful, didn't finish",9,false
+93,2025-11-16,North,latte,4,8,positive,"Nice and creamy",5,true
+94,2025-11-16,South,americano,2,4,negative,"Watery and weak",8,false
+95,2025-11-17,East,pastry,5,10,positive,"Perfect morning treat",2,true
+96,2025-11-17,West,espresso,3,6,neutral,"Average at best",6,false
+97,2025-11-18,North,cappuccino,4,8,positive,"Good foam texture",4,true
+98,2025-11-18,South,latte,5,9,positive,"Excellent latte",5,false
+99,2025-11-19,East,americano,3,7,neutral,"Standard coffee",7,true
+100,2025-11-19,West,pastry,2,5,neutral,"Scone was hard",4,false
+101,2025-11-20,North,espresso,5,10,positive,"Perfect espresso shot",3,true
+102,2025-11-20,South,cappuccino,4,8,positive,"Great with cinnamon",5,false
+103,2025-11-21,East,latte,1,2,negative,"Milk was burnt",11,true
+104,2025-11-21,West,americano,3,7,neutral,"Okay black coffee",6,false
+105,2025-11-22,North,pastry,5,9,positive,"Amazing almond croissant",2,true
+106,2025-11-22,South,espresso,4,8,positive,"Rich and flavorful",4,false
+107,2025-11-23,East,cappuccino,3,6,neutral,"Could be better",7,true
+108,2025-11-23,West,latte,2,5,neutral,"Too milky",6,false
+109,2025-11-24,North,americano,5,10,positive,"Strong and smooth",5,true
+110,2025-11-24,South,pastry,4,7,positive,"Fresh and tasty",3,false
+111,2025-11-25,East,espresso,3,7,neutral,"Decent espresso",5,true
+112,2025-11-25,West,cappuccino,1,3,negative,"Terrible, didn't finish",9,false
+113,2025-11-26,North,latte,4,8,positive,"Nice presentation",5,true
+114,2025-11-26,South,americano,2,4,negative,"Tasted old",8,false
+115,2025-11-27,East,pastry,5,10,positive,"Perfect pain au chocolat",2,true
+116,2025-11-27,West,espresso,3,6,neutral,"Average espresso",6,false
+117,2025-11-28,North,cappuccino,4,8,positive,"Good foam consistency",4,true
+118,2025-11-28,South,latte,5,9,positive,"Excellent latte",5,false
+119,2025-11-29,East,americano,3,7,neutral,"Standard americano",7,true
+120,2025-11-29,West,pastry,2,5,neutral,"Muffin was dry",4,false
